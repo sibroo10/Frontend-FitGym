@@ -1,0 +1,30 @@
+// Palet Warna Kosmik FitGym
+$cosmic-navy: #14113a;
+$cosmic-navy-deep: #0c0a26;
+$cosmic-navy-soft: #1d1950;
+$cosmic-navy-card: #1a1647;
+$cosmic-gold: #ffd166;
+$cosmic-gold-soft: #ffe08e;
+$cosmic-pink: #ff5c8a;
+$cosmic-pink-soft: #ff85a8;
+$cosmic-cyan: #5ce1e6;
+$cosmic-purple: #8f7bff;
+
+// Override variabel Bootstrap 5.3
+$primary: $cosmic-pink;
+$secondary: #6c6a94;
+$warning: $cosmic-gold;
+$success: #34d399;
+$danger: #fb7185;
+$info: $cosmic-cyan;
+
+$font-family-sans-serif: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+$headings-font-family: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif;
+$headings-font-weight: 700;
+
+$border-radius: 0.875rem;
+$border-radius-sm: 0.625rem;
+$border-radius-lg: 1.125rem;
+$border-radius-pill: 50rem;
+
+$enable-negative-margins: true;
